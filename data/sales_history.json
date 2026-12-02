@@ -1,5 +1,21 @@
 [
   {
+    "id": "e76dc8bca387",
+    "source": "eBay",
+    "source_key": "ebay",
+    "title": "AUDUBON'S GREAT NATIONAL WORK: THE ROYAL OCTAVO EDITION OF By Ron Tyler **NEW**",
+    "price": 121.49,
+    "price_reliable": true,
+    "price_note": "asking price",
+    "url": "https://www.ebay.com/itm/336916380165",
+    "image_url": "https://i.ebayimg.com/images/g/upcAAeSwCStrBvk3/s-l500.jpg",
+    "edition": "Octavo",
+    "plate_number": null,
+    "target": null,
+    "disappeared_at": "2026-12-02T03:54:55.860985+00:00",
+    "event_type": "sold_at_ask"
+  },
+  {
     "id": "7faa34936ef1",
     "source": "eBay",
     "source_key": "ebay",
@@ -7979,22 +7995,6 @@
     "image_url": "https://www.audubonart.com/wp-content/uploads/2023/04/AWC-178-scaled-350x564.jpg",
     "edition": "Unknown",
     "plate_number": 178,
-    "target": null,
-    "disappeared_at": "2026-10-08T04:00:19.568571+00:00",
-    "event_type": "sold_or_removed"
-  },
-  {
-    "id": "79f77cc77ac0",
-    "source": "Audubon Art",
-    "source_key": "audubonart",
-    "title": "Audubon\u2019s Watercolors Pl. 179, House Wren",
-    "price": 480.0,
-    "price_reliable": true,
-    "price_note": "listed price",
-    "url": "https://www.audubonart.com/product/audubons-watercolors-pl-179-house-wren/",
-    "image_url": "https://www.audubonart.com/wp-content/uploads/2023/04/AWC-179-scaled-350x525.jpg",
-    "edition": "Unknown",
-    "plate_number": 179,
     "target": null,
     "disappeared_at": "2026-10-08T04:00:19.568571+00:00",
     "event_type": "sold_or_removed"
