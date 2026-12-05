@@ -1,5 +1,21 @@
 [
   {
+    "id": "fc14d1c94170",
+    "source": "Invaluable",
+    "source_key": "invaluable",
+    "title": "AUDUBON ENGRAVINGS",
+    "price": null,
+    "price_reliable": false,
+    "price_note": "estimate only (hammer price unknown)",
+    "url": "https://www.invaluable.com/auction-lot/250694329F",
+    "image_url": "https://image.invaluable.com/housePhotos/sydneybook/26/823826/H3247-Lt2jKipaoGJm3D_mid.jpg",
+    "edition": "Unknown",
+    "plate_number": null,
+    "target": null,
+    "disappeared_at": "2026-12-05T02:31:39.034651+00:00",
+    "event_type": "sold_or_removed"
+  },
+  {
     "id": "8acd066bb821",
     "source": "eBay",
     "source_key": "ebay",
@@ -7979,22 +7995,6 @@
     "image_url": "https://www.audubonart.com/wp-content/uploads/2023/04/AWC-114-scaled-350x546.jpg",
     "edition": "Unknown",
     "plate_number": 114,
-    "target": null,
-    "disappeared_at": "2026-10-08T04:00:19.568571+00:00",
-    "event_type": "sold_or_removed"
-  },
-  {
-    "id": "9a36f42ee6d4",
-    "source": "Audubon Art",
-    "source_key": "audubonart",
-    "title": "Audubon\u2019s Watercolors Pl. 119, Yellow-throated Vireo",
-    "price": 480.0,
-    "price_reliable": true,
-    "price_note": "listed price",
-    "url": "https://www.audubonart.com/product/audubons-watercolors-pl-119-yellow-throated-vireo/",
-    "image_url": "https://www.audubonart.com/wp-content/uploads/2023/04/AWC-119-scaled-350x569.jpg",
-    "edition": "Unknown",
-    "plate_number": 119,
     "target": null,
     "disappeared_at": "2026-10-08T04:00:19.568571+00:00",
     "event_type": "sold_or_removed"
