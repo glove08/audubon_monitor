@@ -1,5 +1,21 @@
 [
   {
+    "id": "da4b83bd686a",
+    "source": "eBay",
+    "source_key": "ebay",
+    "title": "Audubon's Birds of America: The Royal Octavo ... by Audubon, John James Hardback",
+    "price": 47.59,
+    "price_reliable": true,
+    "price_note": "asking price",
+    "url": "https://www.ebay.com/itm/801003975134",
+    "image_url": "https://i.ebayimg.com/images/g/cr8AAeSwkF5rE2My/s-l500.jpg",
+    "edition": "Octavo",
+    "plate_number": null,
+    "target": null,
+    "disappeared_at": "2026-12-10T02:31:35.915070+00:00",
+    "event_type": "sold_at_ask"
+  },
+  {
     "id": "cdd697a68bda",
     "source": "eBay",
     "source_key": "ebay",
@@ -7979,22 +7995,6 @@
     "image_url": "https://www.audubonart.com/wp-content/uploads/2023/06/OEOC-079-1-350x552.jpg",
     "edition": "Octavo 1st Ed",
     "plate_number": 79,
-    "target": null,
-    "disappeared_at": "2026-10-08T04:00:19.568571+00:00",
-    "event_type": "sold_or_removed"
-  },
-  {
-    "id": "9cfb73bfda2f",
-    "source": "Audubon Art",
-    "source_key": "audubonart",
-    "title": "Audubon 1st Ed. Octavo Pl. 84 Black-throated Green Wood Warbler",
-    "price": 480.0,
-    "price_reliable": true,
-    "price_note": "listed price",
-    "url": "https://www.audubonart.com/product/audubon-1st-ed-octavo-pl-84-black-throated-green-wood-warbler/",
-    "image_url": "https://www.audubonart.com/wp-content/uploads/2023/06/OEOC-084-1-350x552.jpg",
-    "edition": "Octavo 1st Ed",
-    "plate_number": 84,
     "target": null,
     "disappeared_at": "2026-10-08T04:00:19.568571+00:00",
     "event_type": "sold_or_removed"
