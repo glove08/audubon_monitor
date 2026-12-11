@@ -1,5 +1,21 @@
 [
   {
+    "id": "4ee34ad60484",
+    "source": "Antique Audubon",
+    "source_key": "antiqueaudubon",
+    "title": "369 - Great Blue Heron  (ON HOLD)",
+    "price": 975.0,
+    "price_reliable": true,
+    "price_note": "listed price",
+    "url": "https://www.antiqueaudubon.com/store/p263/369-Great-Blue-Heron-Later-Ed.html",
+    "image_url": "https://www.antiqueaudubon.com/uploads/7/0/3/0/70308569/s138670594981673164_p263_i2_w640.jpeg",
+    "edition": "Octavo Later Ed",
+    "plate_number": null,
+    "target": "great blue heron",
+    "disappeared_at": "2026-12-11T14:31:42.576872+00:00",
+    "event_type": "sold_or_removed"
+  },
+  {
     "id": "0a6d8e98d0ec",
     "source": "Invaluable",
     "source_key": "invaluable",
@@ -7979,22 +7995,6 @@
     "image_url": "https://www.audubonart.com/wp-content/uploads/2023/06/OEOC-136-1-350x552.jpg",
     "edition": "Octavo 1st Ed",
     "plate_number": 136,
-    "target": null,
-    "disappeared_at": "2026-10-08T04:00:19.568571+00:00",
-    "event_type": "sold_or_removed"
-  },
-  {
-    "id": "d3d82fc9ff34",
-    "source": "Audubon Art",
-    "source_key": "audubonart",
-    "title": "Audubon 1st Ed. Octavo Pl. 80 Bay-breasted Wood-Warbler",
-    "price": 500.0,
-    "price_reliable": true,
-    "price_note": "listed price",
-    "url": "https://www.audubonart.com/product/audubon-1st-ed-octavo-pl-80-bay-breasted-wood-warbler/",
-    "image_url": "https://www.audubonart.com/wp-content/uploads/2023/06/OEOC-080-1-350x552.jpg",
-    "edition": "Octavo 1st Ed",
-    "plate_number": 80,
     "target": null,
     "disappeared_at": "2026-10-08T04:00:19.568571+00:00",
     "event_type": "sold_or_removed"
