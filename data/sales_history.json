@@ -1,5 +1,21 @@
 [
   {
+    "id": "2b9b9c9d77a6",
+    "source": "eBay",
+    "source_key": "ebay",
+    "title": "Audubon 1st ed Octavo  BLUE WINGED YELLOW SWAMP WARBLER   Birds of America  1840",
+    "price": null,
+    "price_reliable": false,
+    "price_note": "offer accepted (price unknown)",
+    "url": "https://www.ebay.com/itm/366633543724",
+    "image_url": "https://i.ebayimg.com/images/g/SMcAAeSwjhxqkR3U/s-l1600.jpg",
+    "edition": "Octavo 1st Ed",
+    "plate_number": null,
+    "target": null,
+    "disappeared_at": "2026-12-19T02:31:23.699534+00:00",
+    "event_type": "sold_or_removed"
+  },
+  {
     "id": "a6a109420088",
     "source": "eBay",
     "source_key": "ebay",
@@ -7981,22 +7997,6 @@
     "plate_number": null,
     "target": null,
     "disappeared_at": "2026-10-15T20:14:00.781440+00:00",
-    "event_type": "sold_or_removed"
-  },
-  {
-    "id": "799e9fa1b425",
-    "source": "Invaluable",
-    "source_key": "invaluable",
-    "title": "JOHN JAMES LAFOREST AUDUBON (NY, 1785-1851)",
-    "price": null,
-    "price_reliable": false,
-    "price_note": "estimate only (hammer price unknown)",
-    "url": "https://www.invaluable.com/auction-lot/38CCE4CA17",
-    "image_url": "https://image.invaluable.com/housePhotos/thomastonauction/51/820651/H0134-LZMon096N8ALFi_mid.JPG",
-    "edition": "Unknown",
-    "plate_number": null,
-    "target": null,
-    "disappeared_at": "2026-10-15T01:32:02.869528+00:00",
     "event_type": "sold_or_removed"
   }
 ]
