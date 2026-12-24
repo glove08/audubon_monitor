@@ -1,5 +1,37 @@
 [
   {
+    "id": "85b0fa122e9f",
+    "source": "eBay",
+    "source_key": "ebay",
+    "title": "Antique Original Audubon Royal Octavo \"Wood Duck / Summer Duck\" Colored Print VG",
+    "price": null,
+    "price_reliable": false,
+    "price_note": "auction closed (final price unknown)",
+    "url": "https://www.ebay.com/itm/128255617458",
+    "image_url": "https://i.ebayimg.com/images/g/VwwAAeSwno1rI0cT/s-l1600.jpg",
+    "edition": "Octavo",
+    "plate_number": null,
+    "target": null,
+    "disappeared_at": "2026-12-24T02:31:25.824455+00:00",
+    "event_type": "sold_or_removed"
+  },
+  {
+    "id": "acfe7c203a2a",
+    "source": "eBay",
+    "source_key": "ebay",
+    "title": "Antique Original Audubon Royal Octavo \"Western Duck - Males\" Colored Print Bowen",
+    "price": null,
+    "price_reliable": false,
+    "price_note": "auction closed (final price unknown)",
+    "url": "https://www.ebay.com/itm/128255598414",
+    "image_url": "https://i.ebayimg.com/images/g/JfwAAeSwe4hrI0D3/s-l1600.jpg",
+    "edition": "Octavo",
+    "plate_number": null,
+    "target": null,
+    "disappeared_at": "2026-12-24T02:31:25.824455+00:00",
+    "event_type": "sold_or_removed"
+  },
+  {
     "id": "ff0c42b87c90",
     "source": "eBay",
     "source_key": "ebay",
@@ -7966,37 +7998,5 @@
     "target": null,
     "disappeared_at": "2026-10-19T16:16:52.113149+00:00",
     "event_type": "sold_at_ask"
-  },
-  {
-    "id": "8d9c6af3812c",
-    "source": "Invaluable",
-    "source_key": "invaluable",
-    "title": "Audubon, First Ed - Baltimore Oriole, or Hang-nest",
-    "price": null,
-    "price_reliable": false,
-    "price_note": "estimate only (hammer price unknown)",
-    "url": "https://www.invaluable.com/auction-lot/88F6512E2C",
-    "image_url": "https://image.invaluable.com/housePhotos/trillium/93/820093/H20843-LjqdRfCwlZkVab_mid.jpg",
-    "edition": "Octavo 1st Ed",
-    "plate_number": null,
-    "target": "baltimore oriole",
-    "disappeared_at": "2026-10-19T16:16:52.113149+00:00",
-    "event_type": "sold_or_removed"
-  },
-  {
-    "id": "33fc9d5e1fda",
-    "source": "Invaluable",
-    "source_key": "invaluable",
-    "title": "Audubon, First Ed - Great Cinereous Owl. 35",
-    "price": null,
-    "price_reliable": false,
-    "price_note": "estimate only (hammer price unknown)",
-    "url": "https://www.invaluable.com/auction-lot/5E1B8DE3E7",
-    "image_url": "https://image.invaluable.com/housePhotos/trillium/93/820093/H20843-LyyrsRE23ne7CV_mid.jpg",
-    "edition": "Octavo 1st Ed",
-    "plate_number": null,
-    "target": null,
-    "disappeared_at": "2026-10-19T16:16:52.113149+00:00",
-    "event_type": "sold_or_removed"
   }
 ]
