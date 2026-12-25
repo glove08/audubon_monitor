@@ -1,5 +1,37 @@
 [
   {
+    "id": "3d7ef1975448",
+    "source": "eBay",
+    "source_key": "ebay",
+    "title": "Antique Original Audubon Royal Octavo \"Eider Duck\" Colored Print VG J.T. Bowen",
+    "price": null,
+    "price_reliable": false,
+    "price_note": "auction closed (final price unknown)",
+    "url": "https://www.ebay.com/itm/128258357458",
+    "image_url": "https://i.ebayimg.com/images/g/YYcAAeSw8OprJVVV/s-l1600.jpg",
+    "edition": "Octavo",
+    "plate_number": null,
+    "target": null,
+    "disappeared_at": "2026-12-25T16:30:37.678792+00:00",
+    "event_type": "sold_or_removed"
+  },
+  {
+    "id": "7339c321dc2e",
+    "source": "eBay",
+    "source_key": "ebay",
+    "title": "Antique Original Audubon Royal Octavo \"Long-Tailed Duck\" Colored Print VG Bowen",
+    "price": null,
+    "price_reliable": false,
+    "price_note": "auction closed (final price unknown)",
+    "url": "https://www.ebay.com/itm/128258383494",
+    "image_url": "https://i.ebayimg.com/images/g/fzcAAeSwcAZrJVkI/s-l1600.jpg",
+    "edition": "Octavo",
+    "plate_number": null,
+    "target": null,
+    "disappeared_at": "2026-12-25T16:30:37.678792+00:00",
+    "event_type": "sold_or_removed"
+  },
+  {
     "id": "25f279fd47fc",
     "source": "eBay",
     "source_key": "ebay",
@@ -7965,38 +7997,6 @@
     "plate_number": null,
     "target": null,
     "disappeared_at": "2026-10-19T19:17:12.537323+00:00",
-    "event_type": "sold_or_removed"
-  },
-  {
-    "id": "74acc38f209a",
-    "source": "eBay",
-    "source_key": "ebay",
-    "title": "Audubon Octavo 1st Ed Bird Art -  TENNESSEE SWAMP WARBLER,  c1840's, Ex Cond.",
-    "price": null,
-    "price_reliable": false,
-    "price_note": "offer accepted (price unknown)",
-    "url": "https://www.ebay.com/itm/336602950953",
-    "image_url": "https://i.ebayimg.com/images/g/5CEAAeSwEAdqFa12/s-l1600.jpg",
-    "edition": "Octavo 1st Ed",
-    "plate_number": null,
-    "target": null,
-    "disappeared_at": "2026-10-19T16:16:52.113149+00:00",
-    "event_type": "sold_or_removed"
-  },
-  {
-    "id": "f488f8550697",
-    "source": "eBay",
-    "source_key": "ebay",
-    "title": "Audubon 1st ed Octavo PIED DUCK (Extinct) Birds of America 1840 original #400",
-    "price": null,
-    "price_reliable": false,
-    "price_note": "offer accepted (price unknown)",
-    "url": "https://www.ebay.com/itm/257354130619",
-    "image_url": "https://i.ebayimg.com/images/g/QnoAAeSw9Q5pi2q-/s-l1600.jpg",
-    "edition": "Octavo 1st Ed",
-    "plate_number": 400,
-    "target": null,
-    "disappeared_at": "2026-10-19T16:16:52.113149+00:00",
     "event_type": "sold_or_removed"
   }
 ]
