@@ -1,5 +1,37 @@
 [
   {
+    "id": "e8710e432f94",
+    "source": "eBay",
+    "source_key": "ebay",
+    "title": "Antique Original Audubon Royal Octavo \"Belted Kingfisher\" Colored Print VG Bowen",
+    "price": null,
+    "price_reliable": false,
+    "price_note": "auction closed (final price unknown)",
+    "url": "https://www.ebay.com/itm/128258477373",
+    "image_url": "https://i.ebayimg.com/images/g/tA0AAeSwMNBrJWRV/s-l1600.jpg",
+    "edition": "Octavo",
+    "plate_number": null,
+    "target": "belted kingfisher",
+    "disappeared_at": "2026-12-26T02:31:18.854140+00:00",
+    "event_type": "sold_or_removed"
+  },
+  {
+    "id": "9462590bf6f7",
+    "source": "eBay",
+    "source_key": "ebay",
+    "title": "Antique Original Audubon Royal Octavo \"Arctic Blue Bird\" Colored Print VTG Bowen",
+    "price": null,
+    "price_reliable": false,
+    "price_note": "auction closed (final price unknown)",
+    "url": "https://www.ebay.com/itm/128258440330",
+    "image_url": "https://i.ebayimg.com/images/g/o5MAAeSwHOprJV90/s-l1600.jpg",
+    "edition": "Octavo",
+    "plate_number": null,
+    "target": null,
+    "disappeared_at": "2026-12-26T02:31:18.854140+00:00",
+    "event_type": "sold_or_removed"
+  },
+  {
     "id": "3d7ef1975448",
     "source": "eBay",
     "source_key": "ebay",
@@ -7966,37 +7998,5 @@
     "target": null,
     "disappeared_at": "2026-10-20T18:17:00.811568+00:00",
     "event_type": "sold_at_ask"
-  },
-  {
-    "id": "c1e2fcc12b70",
-    "source": "eBay",
-    "source_key": "ebay",
-    "title": "Audubon Octavo Birds Of America Print GREAT CAROLINA WREN 117",
-    "price": null,
-    "price_reliable": false,
-    "price_note": "offer accepted (price unknown)",
-    "url": "https://www.ebay.com/itm/198382371489",
-    "image_url": "https://i.ebayimg.com/images/g/k-oAAeSw5AhqA6vt/s-l1600.jpg",
-    "edition": "Octavo",
-    "plate_number": null,
-    "target": null,
-    "disappeared_at": "2026-10-20T04:16:58.380273+00:00",
-    "event_type": "sold_or_removed"
-  },
-  {
-    "id": "968984c4e31c",
-    "source": "eBay",
-    "source_key": "ebay",
-    "title": "Audubon 1st Ed Octavo Bird Art - BAY-BREASTED  WOOD WARBLER, c1840's, Framed",
-    "price": null,
-    "price_reliable": false,
-    "price_note": "offer accepted (price unknown)",
-    "url": "https://www.ebay.com/itm/335897478991",
-    "image_url": "https://i.ebayimg.com/images/g/328AAOSwespn8Y-y/s-l1600.jpg",
-    "edition": "Octavo 1st Ed",
-    "plate_number": null,
-    "target": null,
-    "disappeared_at": "2026-10-19T19:17:12.537323+00:00",
-    "event_type": "sold_or_removed"
   }
 ]
