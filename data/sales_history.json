@@ -1,5 +1,21 @@
 [
   {
+    "id": "554003ebe4a9",
+    "source": "eBay",
+    "source_key": "ebay",
+    "title": "Audubon 1st ed Octavo  WARBLING VIREO OR GREENLET Birds of America 1840 original",
+    "price": null,
+    "price_reliable": false,
+    "price_note": "offer accepted (price unknown)",
+    "url": "https://www.ebay.com/itm/365759541535",
+    "image_url": "https://i.ebayimg.com/images/g/VKkAAeSwG5pohEIn/s-l1600.jpg",
+    "edition": "Octavo 1st Ed",
+    "plate_number": null,
+    "target": null,
+    "disappeared_at": "2026-12-29T02:31:21.773436+00:00",
+    "event_type": "sold_or_removed"
+  },
+  {
     "id": "5576eaee5b24",
     "source": "eBay",
     "source_key": "ebay",
@@ -7980,22 +7996,6 @@
     "edition": "Unknown",
     "plate_number": null,
     "target": "trumpeter swan",
-    "disappeared_at": "2026-10-22T01:31:44.853281+00:00",
-    "event_type": "sold_or_removed"
-  },
-  {
-    "id": "2f318d4454de",
-    "source": "Invaluable",
-    "source_key": "invaluable",
-    "title": "After John James Audubon (American, 1785-1851), \"American Sparrow Hawk\"",
-    "price": null,
-    "price_reliable": false,
-    "price_note": "estimate only (hammer price unknown)",
-    "url": "https://www.invaluable.com/auction-lot/CA0A9B6144",
-    "image_url": "https://image.invaluable.com/housePhotos/fontainesauction/95/816895/H0096-L8zt2d7EDZ8NnO_mid.JPG",
-    "edition": "Unknown",
-    "plate_number": null,
-    "target": null,
     "disappeared_at": "2026-10-22T01:31:44.853281+00:00",
     "event_type": "sold_or_removed"
   }
