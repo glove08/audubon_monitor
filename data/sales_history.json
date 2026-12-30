@@ -1,5 +1,21 @@
 [
   {
+    "id": "883cfe6977b7",
+    "source": "eBay",
+    "source_key": "ebay",
+    "title": "Antique Original Audubon Royal Octavo \"American Bison Or Buffalo\" Colored Print",
+    "price": null,
+    "price_reliable": false,
+    "price_note": "auction closed (final price unknown)",
+    "url": "https://www.ebay.com/itm/128266100329",
+    "image_url": "https://i.ebayimg.com/images/g/tSAAAeSwoplrIf2o/s-l1600.jpg",
+    "edition": "Octavo",
+    "plate_number": null,
+    "target": null,
+    "disappeared_at": "2026-12-30T18:21:30.082851+00:00",
+    "event_type": "sold_or_removed"
+  },
+  {
     "id": "554003ebe4a9",
     "source": "eBay",
     "source_key": "ebay",
@@ -7980,22 +7996,6 @@
     "edition": "Unknown",
     "plate_number": null,
     "target": "pileated woodpecker",
-    "disappeared_at": "2026-10-22T01:31:44.853281+00:00",
-    "event_type": "sold_or_removed"
-  },
-  {
-    "id": "1f281d74bd25",
-    "source": "Invaluable",
-    "source_key": "invaluable",
-    "title": "After John James Audubon (American, 1785-1851), \"Trumpeter Swan\"",
-    "price": null,
-    "price_reliable": false,
-    "price_note": "estimate only (hammer price unknown)",
-    "url": "https://www.invaluable.com/auction-lot/D18AF85A56",
-    "image_url": "https://image.invaluable.com/housePhotos/fontainesauction/95/816895/H0096-LxPpHNzwYGuHEJ_mid.JPG",
-    "edition": "Unknown",
-    "plate_number": null,
-    "target": "trumpeter swan",
     "disappeared_at": "2026-10-22T01:31:44.853281+00:00",
     "event_type": "sold_or_removed"
   }
