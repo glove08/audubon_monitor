@@ -1,5 +1,21 @@
 [
   {
+    "id": "3dd065a17624",
+    "source": "eBay",
+    "source_key": "ebay",
+    "title": "Ron TYLER / Audubon's Great National Work The Royal Octavo Limited Signed 1st ed",
+    "price": null,
+    "price_reliable": false,
+    "price_note": "offer accepted (price unknown)",
+    "url": "https://www.ebay.com/itm/137838986300",
+    "image_url": "https://i.ebayimg.com/images/g/aIkAAeSwDV1pCU9Y/s-l1600.jpg",
+    "edition": "Octavo 1st Ed",
+    "plate_number": null,
+    "target": null,
+    "disappeared_at": "2026-12-31T06:21:28.236135+00:00",
+    "event_type": "sold_or_removed"
+  },
+  {
     "id": "883cfe6977b7",
     "source": "eBay",
     "source_key": "ebay",
@@ -7980,22 +7996,6 @@
     "edition": "Unknown",
     "plate_number": null,
     "target": null,
-    "disappeared_at": "2026-10-22T01:31:44.853281+00:00",
-    "event_type": "sold_or_removed"
-  },
-  {
-    "id": "94fb2c38bf35",
-    "source": "Invaluable",
-    "source_key": "invaluable",
-    "title": "After John James Audubon (American, 1785-1851), \"Pileated Woodpecker\"",
-    "price": null,
-    "price_reliable": false,
-    "price_note": "estimate only (hammer price unknown)",
-    "url": "https://www.invaluable.com/auction-lot/7B4BBDFF3D",
-    "image_url": "https://image.invaluable.com/housePhotos/fontainesauction/95/816895/H0096-LIwN2Rpe6n7VNO_mid.JPG",
-    "edition": "Unknown",
-    "plate_number": null,
-    "target": "pileated woodpecker",
     "disappeared_at": "2026-10-22T01:31:44.853281+00:00",
     "event_type": "sold_or_removed"
   }
